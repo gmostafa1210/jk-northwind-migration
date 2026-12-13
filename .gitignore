@@ -221,3 +221,27 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ---- Northwind migration repo ----
+# keep the run logs: they are the evidence for migration_log.docx
+!logs/**/*.log
+
+# Office lock and temp files (created while the .docx files are open)
+~$*
+.~lock.*#
+*.tmp
+
+# Database dumps and filestores: large, rebuilt by the scripts, never in git
+*.dump
+*.backup
+*.sql.gz
+*filestore*.tgz
+filestore/
+
+# Editors and OS
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db

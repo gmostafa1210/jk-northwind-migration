@@ -1,0 +1,51 @@
+[
+ {
+  "xmlid": "studio_customization.customer_po_sales_or_db13c958-e729-412a-838f-09fa93b4d18f",
+  "model": "sale.order",
+  "name": "x_studio_customer_po",
+  "ttype": "char",
+  "label": "Customer PO",
+  "relation": false,
+  "selection": []
+ },
+ {
+  "xmlid": "studio_customization.customer_since_conta_253010c2-fb4e-437d-aa5f-7c92b17419a0",
+  "model": "res.partner",
+  "name": "x_studio_customer_since",
+  "ttype": "date",
+  "label": "Customer Since",
+  "relation": false,
+  "selection": []
+ },
+ {
+  "xmlid": "studio_customization.loyalty_tier_contact_145b25e7-36d2-4a2b-b521-f035c5383808",
+  "model": "res.partner",
+  "name": "x_studio_loyalty_tier",
+  "ttype": "selection",
+  "label": "Loyalty Tier",
+  "relation": false,
+  "selection": [
+   [
+    "bronze",
+    "Bronze"
+   ],
+   [
+    "silver",
+    "Silver"
+   ],
+   [
+    "gold",
+    "Gold"
+   ]
+  ]
+ },
+ {
+  "xmlid": "studio_customization.rush_order_sales_ord_69f2be55-3bcd-4337-8974-34aa4d698f46",
+  "model": "sale.order",
+  "name": "x_studio_rush_order",
+  "ttype": "boolean",
+  "label": "Rush Order",
+  "relation": false,
+  "selection": []
+ }
+]

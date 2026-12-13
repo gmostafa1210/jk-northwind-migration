@@ -1,0 +1,130 @@
+== 1. restore nw18_ce as nw19_ce
+NOTICE:  database "nw19_ce" does not exist, skipping
+== 2. OpenUpgrade coverage of the installed modules
+account                                       Done            
+account_add_gln                               Nothing to do   No DB layout changes.
+account_check_printing                        (no status)     
+account_edi_ubl_cii                           Done            
+account_payment                               Done            
+analytic                                      Nothing to do   
+attachment_indexation                         Nothing to do   No DB layout changes.
+auth_signup                                   Done            
+auth_totp                                     Nothing to do   
+auth_totp_mail                                Done            
+auth_totp_portal                              Nothing to do   No DB layout changes.
+barcodes                                      Nothing to do   No DB layout changes.
+barcodes_gs1_nomenclature                     Done            
+base                                          Done            
+base_automation                               Done            
+base_import                                   Nothing to do   No DB layout changes.
+base_import_module                            Nothing to do   No DB layout changes.
+base_install_request                          Done            
+base_setup                                    Done            
+bus                                           Nothing to do   
+calendar                                      Done            
+calendar_sms                                  Nothing to do   
+contacts                                      Nothing to do   
+crm                                           Done            
+crm_iap_enrich                                Nothing to do   No DB layout changes.
+crm_iap_mine                                  Done            
+crm_sms                                       Nothing to do   No DB layout changes.
+delivery                                      Done            
+digest                                        Done            
+google_gmail                                  Nothing to do   
+google_recaptcha                              Nothing to do   No DB layout changes.
+html_editor                                   Nothing to do   
+http_routing                                  Nothing to do   
+iap                                           Nothing to do   No DB layout changes.
+iap_crm                                       Nothing to do   No DB layout changes.
+iap_mail                                      Nothing to do   No DB layout changes.
+l10n_us                                       (no status)     
+l10n_us_account                               (no status)     
+mail                                          Done            
+mail_bot                                      Nothing to do   
+northwind_custom                              NOT LISTED      custom or not in Odoo 19 CE
+northwind_delivery                            NOT LISTED      custom or not in Odoo 19 CE
+onboarding                                    Nothing to do   
+partner_autocomplete                          Nothing to do   
+payment                                       Done            
+phone_validation                              Nothing to do   
+portal                                        Done            
+portal_rating                                 Nothing to do   No DB layout changes.
+privacy_lookup                                Nothing to do   No DB layout changes.
+product                                       Done            
+purchase                                      Done            
+purchase_edi_ubl_bis3                         Nothing to do   
+purchase_stock                                Done            
+rating                                        Done            
+resource                                      Done            
+resource_mail                                 Nothing to do   
+sale                                          Done            
+sale_async_emails                             Done            Merged into sale.
+sale_crm                                      Nothing to do   
+sale_edi_ubl                                  Nothing to do   
+sale_management                               Done            
+sale_pdf_quote_builder                        Nothing to do   
+sale_purchase                                 Nothing to do   
+sale_purchase_stock                           Nothing to do   
+sale_sms                                      Nothing to do   No DB layout changes.
+sales_team                                    Nothing to do   
+sale_stock                                    Done            
+sms                                           Done            
+snailmail                                     Nothing to do   
+snailmail_account                             Nothing to do   No DB layout changes.
+social_media                                  Nothing to do   
+spreadsheet                                   Nothing to do   No DB layout changes.
+spreadsheet_account                           Nothing to do   No DB layout changes.
+spreadsheet_dashboard                         Done            
+spreadsheet_dashboard_account                 Nothing to do   No DB layout changes.
+spreadsheet_dashboard_sale                    Nothing to do   No DB layout changes.
+spreadsheet_dashboard_stock_account           Nothing to do   No DB layout changes.
+spreadsheet_dashboard_website_sale            Nothing to do   No DB layout changes.
+stock                                         Done            
+stock_account                                 Done            
+stock_delivery                                Nothing to do   
+stock_sms                                     Done            
+theme_default                                 Nothing to do   No DB layout changes.
+uom                                           Done            
+utm                                           Nothing to do   
+web                                           Nothing to do   
+web_editor                                    Done            Merged into html_editor.
+website                                       Done            
+website_crm                                   Nothing to do   No DB layout changes.
+website_crm_sms                               Nothing to do   No DB layout changes.
+website_mail                                  Nothing to do   No DB layout changes.
+website_payment                               Done            
+website_sale                                  Done            
+website_sale_autocomplete                     Nothing to do   No DB layout changes.
+website_sale_stock                            Nothing to do   
+website_sms                                   Nothing to do   No DB layout changes.
+web_tour                                      Nothing to do   
+web_unsplash                                  Nothing to do   No DB layout changes.
+
+98 installed, 5 without 'Done'/'Nothing to do': account_check_printing, l10n_us, l10n_us_account, northwind_custom, northwind_delivery
+== 3. OpenUpgrade run (-u all)
+upgrade took 163s
+2026-12-13 11:40:55,699 63524 ERROR nw19_ce OpenUpgrade: chart template False unknown (not yet migrated?) 
+2026-12-13 11:40:57,303 63524 ERROR nw19_ce OpenUpgrade: chart template False unknown (not yet migrated?) 
+2026-12-13 11:40:57,955 63524 ERROR nw19_ce odoo.modules.loading: Some modules have inconsistent states, some dependencies may be missing: ['account_accountant', 'account_accountant_check_printing', 'account_auto_transfer', 'account_bank_statement_import', 'account_bank_statement_import_camt', 'account_bank_statement_import_csv', 'account_bank_statement_import_ofx', 'account_base_import', 'account_extract', 'account_invoice_extract', 'account_invoice_extract_purchase', 'account_online_synchronization', 'analytic_enterprise', 'contacts_enterprise', 'crm_enterprise', 'currency_rate_live', 'digest_enterprise', 'iap_extract', 'l10n_us_1099', 'mail_enterprise', 'mail_mobile', 'product_barcodelookup', 'sale_account_accountant', 'spreadsheet_dashboard_crm', 'spreadsheet_dashboard_edition', 'spreadsheet_dashboard_purchase_stock', 'spreadsheet_dashboard_stock', 'spreadsheet_edition', 'spreadsheet_sale_management', 'stock_accountant', 'stock_barcode', 'stock_enterprise', 'web_cohort', 'web_enterprise', 'web_gantt', 'web_grid', 'web_map', 'web_mobile', 'website_enterprise', 'website_product_barcodelookup', 'website_sale_dashboard'] 
+2026-12-13 11:41:49,718 63524 ERROR nw19_ce odoo.sql_db: bad query: b'DELETE FROM "res_partner" WHERE id IN (32)'
+2026-12-13 11:41:50,044 63524 ERROR nw19_ce odoo.sql_db: bad query: b'DELETE FROM "res_partner" WHERE id IN (25)'
+2026-12-13 11:41:50,066 63524 ERROR nw19_ce odoo.sql_db: bad query: b'DELETE FROM "res_partner" WHERE id IN (24)'
+2026-12-13 11:41:50,419 63524 ERROR nw19_ce odoo.sql_db: bad query: b'DELETE FROM "res_partner" WHERE id IN (16)'
+2026-12-13 11:41:50,484 63524 ERROR nw19_ce odoo.sql_db: bad query: b'DELETE FROM "res_partner" WHERE id IN (15)'
+2026-12-13 11:41:50,572 63524 ERROR nw19_ce odoo.sql_db: bad query: b'DELETE FROM "res_partner" WHERE id IN (14)'
+2026-12-13 11:41:50,695 63524 ERROR nw19_ce odoo.sql_db: bad query: b'DELETE FROM "res_partner" WHERE id IN (12)'
+2026-12-13 11:41:50,789 63524 ERROR nw19_ce odoo.sql_db: bad query: b'DELETE FROM "res_partner" WHERE id IN (11)'
+2026-12-13 11:41:50,857 63524 ERROR nw19_ce odoo.sql_db: bad query: b'DELETE FROM "res_partner" WHERE id IN (10)'
+2026-12-13 11:41:50,937 63524 ERROR nw19_ce odoo.sql_db: bad query: b'DELETE FROM "res_partner" WHERE id IN (9)'
+== 4. start normally on 19 CE (no openupgrade_framework) and check
+2026-12-13 11:41:57,397 63874 WARNING nw19_ce odoo.addons.attachment_indexation.models.ir_attachment: Attachment indexation of PDF documents is unavailable because the 'pdfminer.six' Python library cannot be found on the system. You may install it from https://pypi.org/project/pdfminer.six/ (e.g. `pip3 install pdfminer.six`) 
+2026-12-13 11:41:59,049 63874 ERROR nw19_ce odoo.modules.loading: Some modules have inconsistent states, some dependencies may be missing: ['account_accountant', 'account_accountant_check_printing', 'account_auto_transfer', 'account_bank_statement_import', 'account_bank_statement_import_camt', 'account_bank_statement_import_csv', 'account_bank_statement_import_ofx', 'account_base_import', 'account_extract', 'account_invoice_extract', 'account_invoice_extract_purchase', 'account_online_synchronization', 'analytic_enterprise', 'contacts_enterprise', 'crm_enterprise', 'currency_rate_live', 'digest_enterprise', 'iap_extract', 'l10n_us_1099', 'mail_enterprise', 'mail_mobile', 'product_barcodelookup', 'sale_account_accountant', 'spreadsheet_dashboard_crm', 'spreadsheet_dashboard_edition', 'spreadsheet_dashboard_purchase_stock', 'spreadsheet_dashboard_stock', 'spreadsheet_edition', 'spreadsheet_sale_management', 'stock_accountant', 'stock_barcode', 'stock_enterprise', 'web_cohort', 'web_enterprise', 'web_gantt', 'web_grid', 'web_map', 'web_mobile', 'website_enterprise', 'website_product_barcodelookup', 'website_sale_dashboard'] 
+2026-12-13 11:42:00,335 63884 WARNING nw19_ce odoo.addons.attachment_indexation.models.ir_attachment: Attachment indexation of PDF documents is unavailable because the 'pdfminer.six' Python library cannot be found on the system. You may install it from https://pypi.org/project/pdfminer.six/ (e.g. `pip3 install pdfminer.six`) 
+2026-12-13 11:42:01,437 63884 ERROR nw19_ce odoo.modules.loading: Some modules have inconsistent states, some dependencies may be missing: ['account_accountant', 'account_accountant_check_printing', 'account_auto_transfer', 'account_bank_statement_import', 'account_bank_statement_import_camt', 'account_bank_statement_import_csv', 'account_bank_statement_import_ofx', 'account_base_import', 'account_extract', 'account_invoice_extract', 'account_invoice_extract_purchase', 'account_online_synchronization', 'analytic_enterprise', 'contacts_enterprise', 'crm_enterprise', 'currency_rate_live', 'digest_enterprise', 'iap_extract', 'l10n_us_1099', 'mail_enterprise', 'mail_mobile', 'product_barcodelookup', 'sale_account_accountant', 'spreadsheet_dashboard_crm', 'spreadsheet_dashboard_edition', 'spreadsheet_dashboard_purchase_stock', 'spreadsheet_dashboard_stock', 'spreadsheet_edition', 'spreadsheet_sale_management', 'stock_accountant', 'stock_barcode', 'stock_enterprise', 'web_cohort', 'web_enterprise', 'web_gantt', 'web_grid', 'web_map', 'web_mobile', 'website_enterprise', 'website_product_barcodelookup', 'website_sale_dashboard'] 
+  sale.order.x_studio_customer_po: 22 records with a value
+  sale.order.x_studio_rush_order: 11 records with a value
+  res.partner.x_studio_loyalty_tier: 9 records with a value
+  res.partner.x_studio_customer_since: 9 records with a value
+PROBLEM: installed but no code: ['stock_barcode', 'account_accountant', 'website_sale_dashboard', 'account_accountant_check_printing', 'account_auto_transfer', 'account_bank_statement_import', 'account_bank_statement_import_camt', 'account_bank_statement_import_csv', 'account_bank_statement_import_ofx', 'account_base_import', 'account_extract', 'account_invoice_extract', 'account_invoice_extract_purchase', 'account_online_synchronization', 'analytic_enterprise', 'contacts_enterprise', 'crm_enterprise', 'currency_rate_live', 'digest_enterprise', 'iap_extract', 'l10n_us_1099', 'mail_enterprise', 'mail_mobile', 'product_barcodelookup', 'sale_account_accountant', 'spreadsheet_dashboard_crm', 'spreadsheet_dashboard_edition', 'spreadsheet_dashboard_purchase_stock', 'spreadsheet_dashboard_stock', 'spreadsheet_edition', 'spreadsheet_sale_management', 'stock_accountant', 'stock_enterprise', 'web_cohort', 'web_enterprise', 'web_gantt', 'web_grid', 'web_map', 'web_mobile', 'website_enterprise', 'website_product_barcodelookup']
+PROBLEM: EE modules not uninstalled: ['stock_barcode', 'account_accountant', 'website_sale_dashboard', 'account_accountant_check_printing', 'account_auto_transfer', 'account_bank_statement_import', 'account_bank_statement_import_camt', 'account_bank_statement_import_csv', 'account_bank_statement_import_ofx', 'account_base_import', 'account_extract', 'account_invoice_extract', 'account_invoice_extract_purchase', 'account_online_synchronization', 'analytic_enterprise', 'contacts_enterprise', 'crm_enterprise', 'currency_rate_live', 'digest_enterprise', 'iap_extract', 'l10n_us_1099', 'mail_enterprise', 'mail_mobile', 'product_barcodelookup', 'sale_account_accountant', 'spreadsheet_dashboard_crm', 'spreadsheet_dashboard_edition', 'spreadsheet_dashboard_purchase_stock', 'spreadsheet_dashboard_stock', 'spreadsheet_edition', 'spreadsheet_sale_management', 'stock_accountant', 'stock_enterprise', 'web_cohort', 'web_enterprise', 'web_gantt', 'web_grid', 'web_map', 'web_mobile', 'website_enterprise', 'website_product_barcodelookup']
+PROBLEM: modules in pending state: ['stock_barcode', 'account_accountant', 'website_sale_dashboard', 'account_accountant_check_printing', 'account_auto_transfer', 'account_bank_statement_import', 'account_bank_statement_import_camt', 'account_bank_statement_import_csv', 'account_bank_statement_import_ofx', 'account_base_import', 'account_extract', 'account_invoice_extract', 'account_invoice_extract_purchase', 'account_online_synchronization', 'analytic_enterprise', 'contacts_enterprise', 'crm_enterprise', 'currency_rate_live', 'digest_enterprise', 'iap_extract', 'l10n_us_1099', 'mail_enterprise', 'mail_mobile', 'product_barcodelookup', 'sale_account_accountant', 'spreadsheet_dashboard_crm', 'spreadsheet_dashboard_edition', 'spreadsheet_dashboard_purchase_stock', 'spreadsheet_dashboard_stock', 'spreadsheet_edition', 'spreadsheet_sale_management', 'stock_accountant', 'stock_enterprise', 'web_cohort', 'web_enterprise', 'web_gantt', 'web_grid', 'web_map', 'web_mobile', 'website_enterprise', 'website_product_barcodelookup']

@@ -1,0 +1,7 @@
+<!-- Odoo Studio: sale.order.form customization | model sale.order | inherits sale.view_order_form -->
+<data>
+  <xpath expr="//field[@name='payment_term_id']" position="after">
+    <field name="x_studio_customer_po"/>
+    <field name="x_studio_rush_order"/>
+  </xpath>
+</data>

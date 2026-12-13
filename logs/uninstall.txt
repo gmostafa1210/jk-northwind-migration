@@ -1,0 +1,18 @@
+2026-12-13 11:37:01,573 63142 WARNING nw18_down odoo.addons.attachment_indexation.models.ir_attachment: Attachment indexation of PDF documents is unavailable because the 'pdfminer' Python library cannot be found on the system. You may install it from https://pypi.org/project/pdfminer.six/ (e.g. `pip3 install pdfminer.six`) 
+uninstalling (apps): documents,helpdesk,sign
+EE still installed after apps: 64
+2026-12-13 11:37:19,708 63171 WARNING nw18_down odoo.addons.attachment_indexation.models.ir_attachment: Attachment indexation of PDF documents is unavailable because the 'pdfminer' Python library cannot be found on the system. You may install it from https://pypi.org/project/pdfminer.six/ (e.g. `pip3 install pdfminer.six`) 
+uninstalling (accounting): account_accountant,account_accountant_batch_payment,account_accountant_check_printing,account_asset,account_auto_transfer,account_avatax,account_avatax_sale,account_avatax_stock,account_bank_statement_extract,account_bank_statement_import,account_bank_statement_import_camt,account_bank_statement_import_csv,account_bank_statement_import_ofx,account_base_import,account_batch_payment,account_disallowed_expenses,account_external_tax,account_extract,account_followup,account_invoice_extract,account_invoice_extract_purchase,account_loans,account_online_synchronization,account_reports,account_reports_cash_basis,accountant,l10n_us_1099,l10n_us_check_printing,l10n_us_payment_nacha,l10n_us_reports
+EE still installed after accounting: 28
+2026-12-13 11:37:39,106 63208 WARNING nw18_down odoo.addons.attachment_indexation.models.ir_attachment: Attachment indexation of PDF documents is unavailable because the 'pdfminer' Python library cannot be found on the system. You may install it from https://pypi.org/project/pdfminer.six/ (e.g. `pip3 install pdfminer.six`) 
+uninstalling (website): website_enterprise,website_product_barcodelookup,website_sale_dashboard,website_studio
+EE still installed after website: 24
+2026-12-13 11:37:49,676 63230 WARNING nw18_down odoo.addons.attachment_indexation.models.ir_attachment: Attachment indexation of PDF documents is unavailable because the 'pdfminer' Python library cannot be found on the system. You may install it from https://pypi.org/project/pdfminer.six/ (e.g. `pip3 install pdfminer.six`) 
+uninstalling (studio): web_studio
+EE still installed after studio: 23
+2026-12-13 11:38:03,726 63257 WARNING nw18_down odoo.addons.attachment_indexation.models.ir_attachment: Attachment indexation of PDF documents is unavailable because the 'pdfminer' Python library cannot be found on the system. You may install it from https://pypi.org/project/pdfminer.six/ (e.g. `pip3 install pdfminer.six`) 
+uninstalling (leftovers): analytic_enterprise,contacts_enterprise,crm_enterprise,currency_rate_live,digest_enterprise,iap_extract,mail_enterprise,mail_mobile,product_barcodelookup,spreadsheet_dashboard_crm,spreadsheet_dashboard_edition,spreadsheet_dashboard_purchase_stock,spreadsheet_dashboard_stock,spreadsheet_edition,spreadsheet_sale_management,stock_barcode,stock_enterprise,web_cohort,web_gantt,web_grid,web_map,web_mobile
+EE still installed after leftovers: 1
+2026-12-13 11:38:15,361 63280 WARNING nw18_down odoo.addons.attachment_indexation.models.ir_attachment: Attachment indexation of PDF documents is unavailable because the 'pdfminer' Python library cannot be found on the system. You may install it from https://pypi.org/project/pdfminer.six/ (e.g. `pip3 install pdfminer.six`) 
+uninstalling (web): web_enterprise
+EE still installed after web: 0

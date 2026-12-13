@@ -1,0 +1,14 @@
+2026-12-13 11:41:56,923 63874 INFO ? odoo: Odoo version 19.0 
+2026-12-13 11:41:56,926 63874 INFO ? odoo: addons paths: _NamespacePath(['/opt/odoo/odoo19/odoo/odoo/addons', '/home/gm/.local/share/Odoo/addons/19.0', '/opt/odoo/odoo19/odoo/addons', '/opt/odoo/odoo19/custom-19/northwind-migration/northwind_delivery_19']) 
+2026-12-13 11:41:56,926 63874 INFO ? odoo: database: gm@localhost:default 
+2026-12-13 11:41:57,343 63874 INFO nw19_ce odoo.modules.loading: loading 1 modules... 
+2026-12-13 11:41:57,348 63874 INFO nw19_ce odoo.modules.loading: 1 modules loaded in 0.00s, 0 queries (+0 extra) 
+2026-12-13 11:41:57,388 63874 INFO nw19_ce odoo.modules.loading: loading 108 modules... 
+2026-12-13 11:41:57,397 63874 WARNING nw19_ce odoo.addons.attachment_indexation.models.ir_attachment: Attachment indexation of PDF documents is unavailable because the 'pdfminer.six' Python library cannot be found on the system. You may install it from https://pypi.org/project/pdfminer.six/ (e.g. `pip3 install pdfminer.six`) 
+2026-12-13 11:41:58,784 63874 INFO nw19_ce odoo.modules.loading: 108 modules loaded in 1.40s, 0 queries (+0 extra) 
+2026-12-13 11:41:59,049 63874 ERROR nw19_ce odoo.modules.loading: Some modules have inconsistent states, some dependencies may be missing: ['account_accountant', 'account_accountant_check_printing', 'account_auto_transfer', 'account_bank_statement_import', 'account_bank_statement_import_camt', 'account_bank_statement_import_csv', 'account_bank_statement_import_ofx', 'account_base_import', 'account_extract', 'account_invoice_extract', 'account_invoice_extract_purchase', 'account_online_synchronization', 'analytic_enterprise', 'contacts_enterprise', 'crm_enterprise', 'currency_rate_live', 'digest_enterprise', 'iap_extract', 'l10n_us_1099', 'mail_enterprise', 'mail_mobile', 'product_barcodelookup', 'sale_account_accountant', 'spreadsheet_dashboard_crm', 'spreadsheet_dashboard_edition', 'spreadsheet_dashboard_purchase_stock', 'spreadsheet_dashboard_stock', 'spreadsheet_edition', 'spreadsheet_sale_management', 'stock_accountant', 'stock_barcode', 'stock_enterprise', 'web_cohort', 'web_enterprise', 'web_gantt', 'web_grid', 'web_map', 'web_mobile', 'website_enterprise', 'website_product_barcodelookup', 'website_sale_dashboard'] 
+2026-12-13 11:41:59,049 63874 INFO nw19_ce odoo.modules.loading: Modules loaded. 
+2026-12-13 11:41:59,112 63874 INFO nw19_ce odoo.registry: Registry loaded in 1.807s 
+2026-12-13 11:41:59,112 63874 INFO nw19_ce odoo.service.server: Initiating shutdown 
+2026-12-13 11:41:59,112 63874 INFO nw19_ce odoo.service.server: Hit CTRL-C again or send a second signal to force the shutdown. 
+2026-12-13 11:41:59,112 63874 INFO nw19_ce odoo.sql_db: ConnectionPool(read/write;used=0/count=0/max=64): Closed 1 connections  

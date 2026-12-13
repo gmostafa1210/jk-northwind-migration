@@ -1,0 +1,2 @@
+732 module rows without 19.0 code set uninstallable
+43 demo xmlids set noupdate=True: {'res.partner': 33, 'res.partner.category': 7, 'res.groups': 3}

@@ -1,0 +1,119 @@
+== 1. restore nw18_ce as nw19_ce
+== 2. OpenUpgrade coverage of the installed modules
+account                                       Done            
+account_add_gln                               Nothing to do   No DB layout changes.
+account_check_printing                        (no status)     
+account_edi_ubl_cii                           Done            
+account_payment                               Done            
+analytic                                      Nothing to do   
+attachment_indexation                         Nothing to do   No DB layout changes.
+auth_signup                                   Done            
+auth_totp                                     Nothing to do   
+auth_totp_mail                                Done            
+auth_totp_portal                              Nothing to do   No DB layout changes.
+barcodes                                      Nothing to do   No DB layout changes.
+barcodes_gs1_nomenclature                     Done            
+base                                          Done            
+base_automation                               Done            
+base_import                                   Nothing to do   No DB layout changes.
+base_import_module                            Nothing to do   No DB layout changes.
+base_install_request                          Done            
+base_setup                                    Done            
+bus                                           Nothing to do   
+calendar                                      Done            
+calendar_sms                                  Nothing to do   
+contacts                                      Nothing to do   
+crm                                           Done            
+crm_iap_enrich                                Nothing to do   No DB layout changes.
+crm_iap_mine                                  Done            
+crm_sms                                       Nothing to do   No DB layout changes.
+delivery                                      Done            
+digest                                        Done            
+google_gmail                                  Nothing to do   
+google_recaptcha                              Nothing to do   No DB layout changes.
+html_editor                                   Nothing to do   
+http_routing                                  Nothing to do   
+iap                                           Nothing to do   No DB layout changes.
+iap_crm                                       Nothing to do   No DB layout changes.
+iap_mail                                      Nothing to do   No DB layout changes.
+l10n_us                                       (no status)     
+l10n_us_account                               (no status)     
+mail                                          Done            
+mail_bot                                      Nothing to do   
+northwind_custom                              NOT LISTED      custom or not in Odoo 19 CE
+northwind_delivery                            NOT LISTED      custom or not in Odoo 19 CE
+onboarding                                    Nothing to do   
+partner_autocomplete                          Nothing to do   
+payment                                       Done            
+phone_validation                              Nothing to do   
+portal                                        Done            
+portal_rating                                 Nothing to do   No DB layout changes.
+privacy_lookup                                Nothing to do   No DB layout changes.
+product                                       Done            
+purchase                                      Done            
+purchase_edi_ubl_bis3                         Nothing to do   
+purchase_stock                                Done            
+rating                                        Done            
+resource                                      Done            
+resource_mail                                 Nothing to do   
+sale                                          Done            
+sale_async_emails                             Done            Merged into sale.
+sale_crm                                      Nothing to do   
+sale_edi_ubl                                  Nothing to do   
+sale_management                               Done            
+sale_pdf_quote_builder                        Nothing to do   
+sale_purchase                                 Nothing to do   
+sale_purchase_stock                           Nothing to do   
+sale_sms                                      Nothing to do   No DB layout changes.
+sales_team                                    Nothing to do   
+sale_stock                                    Done            
+sms                                           Done            
+snailmail                                     Nothing to do   
+snailmail_account                             Nothing to do   No DB layout changes.
+social_media                                  Nothing to do   
+spreadsheet                                   Nothing to do   No DB layout changes.
+spreadsheet_account                           Nothing to do   No DB layout changes.
+spreadsheet_dashboard                         Done            
+spreadsheet_dashboard_account                 Nothing to do   No DB layout changes.
+spreadsheet_dashboard_sale                    Nothing to do   No DB layout changes.
+spreadsheet_dashboard_stock_account           Nothing to do   No DB layout changes.
+spreadsheet_dashboard_website_sale            Nothing to do   No DB layout changes.
+stock                                         Done            
+stock_account                                 Done            
+stock_delivery                                Nothing to do   
+stock_sms                                     Done            
+theme_default                                 Nothing to do   No DB layout changes.
+uom                                           Done            
+utm                                           Nothing to do   
+web                                           Nothing to do   
+web_editor                                    Done            Merged into html_editor.
+website                                       Done            
+website_crm                                   Nothing to do   No DB layout changes.
+website_crm_sms                               Nothing to do   No DB layout changes.
+website_mail                                  Nothing to do   No DB layout changes.
+website_payment                               Done            
+website_sale                                  Done            
+website_sale_autocomplete                     Nothing to do   No DB layout changes.
+website_sale_stock                            Nothing to do   
+website_sms                                   Nothing to do   No DB layout changes.
+web_tour                                      Nothing to do   
+web_unsplash                                  Nothing to do   No DB layout changes.
+
+98 installed, 5 without 'Done'/'Nothing to do': account_check_printing, l10n_us, l10n_us_account, northwind_custom, northwind_delivery
+== 2b. pre-upgrade fixes (leftover module rows, demo xmlids)
+732 module rows without 19.0 code set uninstallable
+43 demo xmlids set noupdate=True: {'res.partner': 33, 'res.partner.category': 7, 'res.groups': 3}
+== 3. OpenUpgrade run (-u all)
+upgrade took 166s
+2026-12-13 15:41:42,953 15588 ERROR nw19_ce OpenUpgrade: chart template False unknown (not yet migrated?) 
+2026-12-13 15:41:44,055 15588 ERROR nw19_ce OpenUpgrade: chart template False unknown (not yet migrated?) 
+== 4. start normally on 19 CE (no openupgrade_framework) and check
+2026-12-13 15:42:40,556 21481 WARNING nw19_ce odoo.addons.attachment_indexation.models.ir_attachment: Attachment indexation of PDF documents is unavailable because the 'pdfminer.six' Python library cannot be found on the system. You may install it from https://pypi.org/project/pdfminer.six/ (e.g. `pip3 install pdfminer.six`) 
+2026-12-13 15:42:42,829 21490 WARNING nw19_ce odoo.addons.attachment_indexation.models.ir_attachment: Attachment indexation of PDF documents is unavailable because the 'pdfminer.six' Python library cannot be found on the system. You may install it from https://pypi.org/project/pdfminer.six/ (e.g. `pip3 install pdfminer.six`) 
+  sale.order.x_studio_customer_po: 22 records with a value
+  sale.order.x_studio_rush_order: 11 records with a value
+  res.partner.x_studio_loyalty_tier: 10 records with a value
+  res.partner.x_studio_customer_since: 10 records with a value
+CHECK OK
+== 5. backup nw19_ce
+UPGRADE DONE

@@ -1,0 +1,7 @@
+<!-- Odoo Studio: res.partner.form customization | model res.partner | inherits base.view_partner_form -->
+<data>
+  <xpath expr="//field[@name='category_id']" position="after">
+    <field name="x_studio_loyalty_tier"/>
+    <field name="x_studio_customer_since"/>
+  </xpath>
+</data>

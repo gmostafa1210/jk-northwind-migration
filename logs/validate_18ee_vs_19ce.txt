@@ -1,0 +1,94 @@
+check                                                              source         target  result
+----------------------------------------------------------------------------------------------------
+balance account id 16                                             -1690.0        -1690.0  ok
+balance account id 27                                            -18040.0       -18040.0  ok
+balance account id 33                                              1690.0         1690.0  ok
+balance account id 45                                            24324.87       24324.87  ok
+balance account id 47                                            -9944.87       -9944.87  ok
+balance account id 7                                               3660.0         3660.0  ok
+count account.bank.statement.line                                      14             14  ok
+count account.move entry                                               16             16  ok
+count account.move in_invoice                                           8              8  ok
+count account.move in_receipt                                           0              0  ok
+count account.move in_refund                                            4              4  ok
+count account.move out_invoice                                         13             13  ok
+count account.move out_receipt                                          0              0  ok
+count account.move out_refund                                           7              7  ok
+count account.move.line                                               113            113  ok
+count account.payment                                                   0              0  ok
+count bank lines reconciled                                             6              6  ok
+count crm.lead                                                         44             44  ok
+count delivery.zone                                                     4              4  ok
+count documents.document                                               26            n/a  EXPECTED: Documents is Enterprise; files exported with folder paths before uninstall
+count helpdesk.ticket                                                  23            n/a  EXPECTED: Helpdesk is Enterprise; tickets exported to CSV/JSON before uninstall
+count product.product                                                  50             50  ok
+count purchase.order                                                   11             11  ok
+count purchase.order.line                                              23             23  ok
+count res.partner                                                      43             43  ok
+count sale.order                                                       43             43  ok
+count sale.order.line                                                  70             70  ok
+count sign.request                                                      2            n/a  EXPECTED: Sign is Enterprise; signed PDFs exported before uninstall
+count stock.move                                                       52             52  ok
+count stock.picking                                                    30             30  ok
+count stock.quant                                                      47             47  ok
+field res.partner.x_studio_customer_since filled                       10             10  ok
+field res.partner.x_studio_customer_since values                   <hash>         <hash>  ok
+field res.partner.x_studio_loyalty_tier filled                         10             10  ok
+field res.partner.x_studio_loyalty_tier values                     <hash>         <hash>  ok
+field sale.order.delivery_zone_id filled                               29             29  ok
+field sale.order.delivery_zone_id values                           <hash>         <hash>  ok
+field sale.order.x_studio_customer_po filled                           22             22  ok
+field sale.order.x_studio_customer_po values                       <hash>         <hash>  ok
+field sale.order.x_studio_rush_order filled                            11             11  ok
+field sale.order.x_studio_rush_order values                        <hash>         <hash>  ok
+payment_state in_invoice not_paid                                     6.0            6.0  ok
+payment_state in_refund not_paid                                      4.0            4.0  ok
+payment_state out_invoice not_paid                                    6.0            6.0  ok
+payment_state out_invoice paid                                        6.0            6.0  ok
+payment_state out_refund not_paid                                     7.0            7.0  ok
+posted residual 2024 in_invoice                                    -880.0         -880.0  ok
+posted residual 2024 in_refund                                       45.0           45.0  ok
+posted residual 2024 out_invoice                                      0.0            0.0  ok
+posted residual 2024 out_refund                                    -150.0         -150.0  ok
+posted residual 2025 in_invoice                                  -1522.27       -1522.27  ok
+posted residual 2025 in_refund                                     667.27         667.27  ok
+posted residual 2025 out_invoice                                   3960.0         3960.0  ok
+posted residual 2025 out_refund                                    -150.0         -150.0  ok
+posted residual 2026 in_invoice                                     -30.0          -30.0  ok
+posted residual 2026 in_refund                                       30.0           30.0  ok
+posted residual 2026 out_invoice                                 124500.0       124500.0  ok
+posted residual 2026 out_refund                                 -124500.0      -124500.0  ok
+posted total 2024 in_invoice                                       -880.0         -880.0  ok
+posted total 2024 in_refund                                          45.0           45.0  ok
+posted total 2024 out_invoice                                      7920.0         7920.0  ok
+posted total 2024 out_refund                                       -150.0         -150.0  ok
+posted total 2025 in_invoice                                     -1522.27       -1522.27  ok
+posted total 2025 in_refund                                        667.27         667.27  ok
+posted total 2025 out_invoice                                      7920.0         7920.0  ok
+posted total 2025 out_refund                                       -150.0         -150.0  ok
+posted total 2026 in_invoice                                        -30.0          -30.0  ok
+posted total 2026 in_refund                                          30.0           30.0  ok
+posted total 2026 out_invoice                                    124500.0       124500.0  ok
+posted total 2026 out_refund                                    -124500.0      -124500.0  ok
+stock product 12 loc 8                                               45.0           45.0  ok
+stock product 13 loc 8                                               50.0           50.0  ok
+stock product 14 loc 8                                               55.0           55.0  ok
+stock product 17 loc 8                                              268.0          268.0  ok
+stock product 18 loc 8                                               18.0           18.0  ok
+stock product 20 loc 8                                               22.0           22.0  ok
+stock product 21 loc 8                                              138.0          138.0  ok
+stock product 23 loc 8                                               26.0           26.0  ok
+stock product 24 loc 8                                               30.0           30.0  ok
+stock product 25 loc 8                                               10.0           10.0  ok
+stock product 26 loc 8                                                2.0            2.0  ok
+stock product 29 loc 8                                              125.0          125.0  ok
+stock product 30 loc 8                                               16.0           16.0  ok
+stock product 32 loc 8                                               -4.0           -4.0  ok
+stock product 33 loc 8                                               80.0           80.0  ok
+stock product 44 loc 17                                              90.0           90.0  ok
+stock product 48 loc 8                                               65.0           65.0  ok
+stock product 49 loc 8                                               70.0           70.0  ok
+stock product 5 loc 8                                                35.0           35.0  ok
+stock product 8 loc 8                                                 4.0            4.0  ok
+----------------------------------------------------------------------------------------------------
+87 equal, 3 expected differences, 0 mismatches

@@ -1,0 +1,344 @@
+[
+ {
+  "ticket_id": 1,
+  "date": "2026-12-13 11:15:42",
+  "author": "OdooBot",
+  "type": "notification",
+  "subtype": "Ticket Created",
+  "body": "<div summary=\"o_mail_notification\"><p>Helpdesk Ticket created</p></div>",
+  "attachments": []
+ },
+ {
+  "ticket_id": 2,
+  "date": "2026-12-13 11:15:42",
+  "author": "OdooBot",
+  "type": "notification",
+  "subtype": "Ticket Created",
+  "body": "<div summary=\"o_mail_notification\"><p>Helpdesk Ticket created</p></div>",
+  "attachments": []
+ },
+ {
+  "ticket_id": 2,
+  "date": "2026-12-13 11:15:43",
+  "author": "My Company (San Francisco)",
+  "type": "auto_comment",
+  "subtype": "Note",
+  "body": "<div>\n    Dear Ready Mat,<br><br>\n    Your request\n    has been received and is being reviewed by our Customer Care team.<br><br>\n    The reference for your ticket is <strong>02</strong>.<br><br>\n\n    To provide any additional information, simply reply to this email.<br><br>\n\n    <div style=\"text-align:center; padding:16px 0px 16px 0px\">\n            <a class=\"btn btn-fill-primary btn-sm\" style=\"background-color:rgb(113, 75, 103); padding:3px 8px; text-decoration:none; color:#fff; border-radius:3px; font-size:13px\" target=\"_blank\" href=\"http://localhost:8069/my/ticket/2?access_token=ee4d85d7-f0ec-4099-9457-3a57c173b77a\">View Ticket</a><br><br>\n    </div>\n\n    Best regards,<br><br>\n    Customer Care Team\n</div>\n        ",
+  "attachments": []
+ },
+ {
+  "ticket_id": 3,
+  "date": "2026-12-13 11:15:42",
+  "author": "OdooBot",
+  "type": "notification",
+  "subtype": "Ticket Created",
+  "body": "<div summary=\"o_mail_notification\"><p>Helpdesk Ticket created</p></div>",
+  "attachments": []
+ },
+ {
+  "ticket_id": 3,
+  "date": "2026-12-13 11:15:43",
+  "author": "My Company (San Francisco)",
+  "type": "auto_comment",
+  "subtype": "Note",
+  "body": "<div>\n    Dear Chester Reed,<br><br>\n    Your request\n    has been received and is being reviewed by our Customer Care team.<br><br>\n    The reference for your ticket is <strong>03</strong>.<br><br>\n\n    To provide any additional information, simply reply to this email.<br><br>\n\n    <div style=\"text-align:center; padding:16px 0px 16px 0px\">\n            <a class=\"btn btn-fill-primary btn-sm\" style=\"background-color:rgb(113, 75, 103); padding:3px 8px; text-decoration:none; color:#fff; border-radius:3px; font-size:13px\" target=\"_blank\" href=\"http://localhost:8069/my/ticket/3?access_token=03432d2e-7ae2-48d4-9260-15b370e11fa2\">View Ticket</a><br><br>\n    </div>\n\n    Best regards,<br><br>\n    Customer Care Team\n</div>\n        ",
+  "attachments": []
+ },
+ {
+  "ticket_id": 4,
+  "date": "2026-12-13 11:15:42",
+  "author": "OdooBot",
+  "type": "notification",
+  "subtype": "Ticket Created",
+  "body": "<div summary=\"o_mail_notification\"><p>Helpdesk Ticket created</p></div>",
+  "attachments": []
+ },
+ {
+  "ticket_id": 4,
+  "date": "2026-12-13 11:15:43",
+  "author": "Ready Mat",
+  "type": "notification",
+  "subtype": "Ticket Rated",
+  "body": "<span><img src=\"/rating/static/src/img/rating_1.png\" alt=\":1/5\" style=\"width:18px; height:18px; float:left; margin-right:5px\">Too late. <br> dissatisfied answer.</span>",
+  "attachments": []
+ },
+ {
+  "ticket_id": 5,
+  "date": "2026-12-13 11:15:42",
+  "author": "OdooBot",
+  "type": "notification",
+  "subtype": "Ticket Created",
+  "body": "<div summary=\"o_mail_notification\"><p>Helpdesk Ticket created</p></div>",
+  "attachments": []
+ },
+ {
+  "ticket_id": 5,
+  "date": "2026-12-13 11:15:43",
+  "author": "Azure Interior",
+  "type": "notification",
+  "subtype": "Ticket Rated",
+  "body": "<span><img src=\"/rating/static/src/img/rating_5.png\" alt=\":5/5\" style=\"width:18px; height:18px; float:left; margin-right:5px\">Quick response with detailed information.</span>",
+  "attachments": []
+ },
+ {
+  "ticket_id": 6,
+  "date": "2026-12-13 11:15:42",
+  "author": "OdooBot",
+  "type": "notification",
+  "subtype": "Ticket Created",
+  "body": "<div summary=\"o_mail_notification\"><p>Helpdesk Ticket created</p></div>",
+  "attachments": []
+ },
+ {
+  "ticket_id": 7,
+  "date": "2026-12-13 11:15:42",
+  "author": "OdooBot",
+  "type": "notification",
+  "subtype": "Ticket Created",
+  "body": "<div summary=\"o_mail_notification\"><p>Helpdesk Ticket created</p></div>",
+  "attachments": []
+ },
+ {
+  "ticket_id": 7,
+  "date": "2026-12-13 11:15:42",
+  "author": "OdooBot",
+  "type": "notification",
+  "subtype": "Note",
+  "body": "<p>This ticket was closed 28 hours after its SLA deadline.</p>",
+  "attachments": []
+ },
+ {
+  "ticket_id": 8,
+  "date": "2026-12-13 11:15:42",
+  "author": "OdooBot",
+  "type": "notification",
+  "subtype": "Ticket Created",
+  "body": "<div summary=\"o_mail_notification\"><p>Helpdesk Ticket created</p></div>",
+  "attachments": []
+ },
+ {
+  "ticket_id": 8,
+  "date": "2026-12-13 11:15:43",
+  "author": "My Company (San Francisco)",
+  "type": "auto_comment",
+  "subtype": "Note",
+  "body": "<div>\n    Dear The Jackson Group,<br><br>\n    Your request\n    has been received and is being reviewed by our VIP Support team.<br><br>\n    The reference for your ticket is <strong>08</strong>.<br><br>\n\n    To provide any additional information, simply reply to this email.<br><br>\n\n    <div style=\"text-align:center; padding:16px 0px 16px 0px\">\n            <a class=\"btn btn-fill-primary btn-sm\" style=\"background-color:rgb(113, 75, 103); padding:3px 8px; text-decoration:none; color:#fff; border-radius:3px; font-size:13px\" target=\"_blank\" href=\"http://localhost:8069/my/ticket/8?access_token=7ce94c6b-1270-4ff3-b663-a04c08461156\">View Ticket</a><br><br>\n    </div>\n\n    Best regards,<br><br>\n    VIP Support Team\n</div>\n        ",
+  "attachments": []
+ },
+ {
+  "ticket_id": 9,
+  "date": "2026-12-13 11:15:42",
+  "author": "OdooBot",
+  "type": "notification",
+  "subtype": "Ticket Created",
+  "body": "<div summary=\"o_mail_notification\"><p>Helpdesk Ticket created</p></div>",
+  "attachments": []
+ },
+ {
+  "ticket_id": 9,
+  "date": "2026-12-13 11:15:43",
+  "author": "My Company (San Francisco)",
+  "type": "auto_comment",
+  "subtype": "Note",
+  "body": "<div>\n    Dear Azure Interior,<br><br>\n    Your request\n    has been received and is being reviewed by our VIP Support team.<br><br>\n    The reference for your ticket is <strong>09</strong>.<br><br>\n\n    To provide any additional information, simply reply to this email.<br><br>\n\n    <div style=\"text-align:center; padding:16px 0px 16px 0px\">\n            <a class=\"btn btn-fill-primary btn-sm\" style=\"background-color:rgb(113, 75, 103); padding:3px 8px; text-decoration:none; color:#fff; border-radius:3px; font-size:13px\" target=\"_blank\" href=\"http://localhost:8069/my/ticket/9?access_token=67dac3e2-efa5-4d27-a76c-2750b6782ace\">View Ticket</a><br><br>\n    </div>\n\n    Best regards,<br><br>\n    VIP Support Team\n</div>\n        ",
+  "attachments": []
+ },
+ {
+  "ticket_id": 10,
+  "date": "2026-12-13 11:15:42",
+  "author": "OdooBot",
+  "type": "notification",
+  "subtype": "Ticket Created",
+  "body": "<div summary=\"o_mail_notification\"><p>Helpdesk Ticket created</p></div>",
+  "attachments": []
+ },
+ {
+  "ticket_id": 10,
+  "date": "2026-12-13 11:15:43",
+  "author": "Acme Corporation",
+  "type": "notification",
+  "subtype": "Ticket Rated",
+  "body": "<span><img src=\"/rating/static/src/img/rating_3.png\" alt=\":3/5\" style=\"width:18px; height:18px; float:left; margin-right:5px\">Quick replacement. <br> Love that you did the quick replacement and refund.</span>",
+  "attachments": []
+ },
+ {
+  "ticket_id": 11,
+  "date": "2026-12-13 11:15:42",
+  "author": "OdooBot",
+  "type": "notification",
+  "subtype": "Ticket Created",
+  "body": "<div summary=\"o_mail_notification\"><p>Helpdesk Ticket created</p></div>",
+  "attachments": []
+ },
+ {
+  "ticket_id": 12,
+  "date": "2026-12-13 11:15:42",
+  "author": "OdooBot",
+  "type": "notification",
+  "subtype": "Ticket Created",
+  "body": "<div summary=\"o_mail_notification\"><p>Helpdesk Ticket created</p></div>",
+  "attachments": []
+ },
+ {
+  "ticket_id": 12,
+  "date": "2026-12-13 11:15:43",
+  "author": "My Company (San Francisco)",
+  "type": "auto_comment",
+  "subtype": "Note",
+  "body": "<div>\n    Dear Chester Reed,<br><br>\n    Your request\n    has been received and is being reviewed by our VIP Support team.<br><br>\n    The reference for your ticket is <strong>12</strong>.<br><br>\n\n    To provide any additional information, simply reply to this email.<br><br>\n\n    <div style=\"text-align:center; padding:16px 0px 16px 0px\">\n            <a class=\"btn btn-fill-primary btn-sm\" style=\"background-color:rgb(113, 75, 103); padding:3px 8px; text-decoration:none; color:#fff; border-radius:3px; font-size:13px\" target=\"_blank\" href=\"http://localhost:8069/my/ticket/12?access_token=8b964d90-7330-4506-8972-76ae1316a8d3\">View Ticket</a><br><br>\n    </div>\n\n    Best regards,<br><br>\n    VIP Support Team\n</div>\n        ",
+  "attachments": []
+ },
+ {
+  "ticket_id": 13,
+  "date": "2026-12-13 11:15:42",
+  "author": "OdooBot",
+  "type": "notification",
+  "subtype": "Ticket Created",
+  "body": "<div summary=\"o_mail_notification\"><p>Helpdesk Ticket created</p></div>",
+  "attachments": []
+ },
+ {
+  "ticket_id": 13,
+  "date": "2026-12-13 11:15:43",
+  "author": "My Company (San Francisco)",
+  "type": "auto_comment",
+  "subtype": "Note",
+  "body": "<div>\n    Dear The Jackson Group,<br><br>\n    Your request\n    has been received and is being reviewed by our VIP Support team.<br><br>\n    The reference for your ticket is <strong>13</strong>.<br><br>\n\n    To provide any additional information, simply reply to this email.<br><br>\n\n    <div style=\"text-align:center; padding:16px 0px 16px 0px\">\n            <a class=\"btn btn-fill-primary btn-sm\" style=\"background-color:rgb(113, 75, 103); padding:3px 8px; text-decoration:none; color:#fff; border-radius:3px; font-size:13px\" target=\"_blank\" href=\"http://localhost:8069/my/ticket/13?access_token=33a680a9-3cfe-460a-b4da-d0181eefd794\">View Ticket</a><br><br>\n    </div>\n\n    Best regards,<br><br>\n    VIP Support Team\n</div>\n        ",
+  "attachments": []
+ },
+ {
+  "ticket_id": 14,
+  "date": "2026-12-13 11:15:42",
+  "author": "OdooBot",
+  "type": "notification",
+  "subtype": "Ticket Created",
+  "body": "<div summary=\"o_mail_notification\"><p>Helpdesk Ticket created</p></div>",
+  "attachments": []
+ },
+ {
+  "ticket_id": 14,
+  "date": "2026-12-13 11:15:43",
+  "author": "My Company (San Francisco)",
+  "type": "auto_comment",
+  "subtype": "Note",
+  "body": "<div>\n    Dear Ready Mat,<br><br>\n    Your request\n    has been received and is being reviewed by our VIP Support team.<br><br>\n    The reference for your ticket is <strong>14</strong>.<br><br>\n\n    To provide any additional information, simply reply to this email.<br><br>\n\n    <div style=\"text-align:center; padding:16px 0px 16px 0px\">\n            <a class=\"btn btn-fill-primary btn-sm\" style=\"background-color:rgb(113, 75, 103); padding:3px 8px; text-decoration:none; color:#fff; border-radius:3px; font-size:13px\" target=\"_blank\" href=\"http://localhost:8069/my/ticket/14?access_token=cd05b5c5-a739-4a69-9bb5-72164f3856cc\">View Ticket</a><br><br>\n    </div>\n\n    Best regards,<br><br>\n    VIP Support Team\n</div>\n        ",
+  "attachments": []
+ },
+ {
+  "ticket_id": 15,
+  "date": "2026-12-13 11:15:42",
+  "author": "OdooBot",
+  "type": "notification",
+  "subtype": "Ticket Created",
+  "body": "<div summary=\"o_mail_notification\"><p>Helpdesk Ticket created</p></div>",
+  "attachments": []
+ },
+ {
+  "ticket_id": 16,
+  "date": "2026-12-13 11:15:42",
+  "author": "OdooBot",
+  "type": "notification",
+  "subtype": "Ticket Created",
+  "body": "<div summary=\"o_mail_notification\"><p>Helpdesk Ticket created</p></div>",
+  "attachments": []
+ },
+ {
+  "ticket_id": 17,
+  "date": "2026-12-13 11:15:42",
+  "author": "OdooBot",
+  "type": "notification",
+  "subtype": "Ticket Created",
+  "body": "<div summary=\"o_mail_notification\"><p>Helpdesk Ticket created</p></div>",
+  "attachments": []
+ },
+ {
+  "ticket_id": 18,
+  "date": "2026-12-13 11:15:42",
+  "author": "OdooBot",
+  "type": "notification",
+  "subtype": "Ticket Created",
+  "body": "<div summary=\"o_mail_notification\"><p>Helpdesk Ticket created</p></div>",
+  "attachments": []
+ },
+ {
+  "ticket_id": 18,
+  "date": "2026-12-13 11:15:43",
+  "author": "Azure Interior",
+  "type": "notification",
+  "subtype": "Ticket Rated",
+  "body": "<span><img src=\"/rating/static/src/img/rating_3.png\" alt=\":3/5\" style=\"width:18px; height:18px; float:left; margin-right:5px\">Good Service</span>",
+  "attachments": []
+ },
+ {
+  "ticket_id": 19,
+  "date": "2026-12-13 11:15:42",
+  "author": "OdooBot",
+  "type": "notification",
+  "subtype": "Ticket Created",
+  "body": "<div summary=\"o_mail_notification\"><p>Helpdesk Ticket created</p></div>",
+  "attachments": []
+ },
+ {
+  "ticket_id": 19,
+  "date": "2026-12-13 11:15:43",
+  "author": "Wood Corner",
+  "type": "notification",
+  "subtype": "Ticket Rated",
+  "body": "<span><img src=\"/rating/static/src/img/rating_5.png\" alt=\":5/5\" style=\"width:18px; height:18px; float:left; margin-right:5px\">Awesome Service.<br>Love to use your product</span>",
+  "attachments": []
+ },
+ {
+  "ticket_id": 20,
+  "date": "2026-12-13 11:15:42",
+  "author": "OdooBot",
+  "type": "notification",
+  "subtype": "Ticket Created",
+  "body": "<div summary=\"o_mail_notification\"><p>Helpdesk Ticket created</p></div>",
+  "attachments": []
+ },
+ {
+  "ticket_id": 21,
+  "date": "2026-12-13 11:15:43",
+  "author": "OdooBot",
+  "type": "notification",
+  "subtype": "Ticket Created",
+  "body": "<div summary=\"o_mail_notification\"><p>Helpdesk Ticket created</p></div>",
+  "attachments": []
+ },
+ {
+  "ticket_id": 21,
+  "date": "2026-12-13 11:15:44",
+  "author": "My Company (San Francisco)",
+  "type": "auto_comment",
+  "subtype": "Note",
+  "body": "<div>\n    Dear Ready Mat,<br><br>\n    Your request\n    has been received and is being reviewed by our Customer Care team.<br><br>\n    The reference for your ticket is <strong>21</strong>.<br><br>\n\n    To provide any additional information, simply reply to this email.<br><br>\n\n    <div style=\"text-align:center; padding:16px 0px 16px 0px\">\n            <a class=\"btn btn-fill-primary btn-sm\" style=\"background-color:rgb(113, 75, 103); padding:3px 8px; text-decoration:none; color:#fff; border-radius:3px; font-size:13px\" target=\"_blank\" href=\"http://localhost:8069/my/ticket/21?access_token=73011d7e-711d-40f8-9450-9ff7a4cead1a\">View Ticket</a><br><br>\n    </div>\n\n    Best regards,<br><br>\n    Customer Care Team\n</div>\n        ",
+  "attachments": []
+ },
+ {
+  "ticket_id": 22,
+  "date": "2026-12-13 11:15:43",
+  "author": "OdooBot",
+  "type": "notification",
+  "subtype": "Ticket Created",
+  "body": "<div summary=\"o_mail_notification\"><p>Helpdesk Ticket created</p></div>",
+  "attachments": []
+ },
+ {
+  "ticket_id": 22,
+  "date": "2026-12-13 11:15:44",
+  "author": "My Company (San Francisco)",
+  "type": "auto_comment",
+  "subtype": "Note",
+  "body": "<div>\n    Dear Chester Reed,<br><br>\n    Your request\n    has been received and is being reviewed by our Customer Care team.<br><br>\n    The reference for your ticket is <strong>22</strong>.<br><br>\n\n    To provide any additional information, simply reply to this email.<br><br>\n\n    <div style=\"text-align:center; padding:16px 0px 16px 0px\">\n            <a class=\"btn btn-fill-primary btn-sm\" style=\"background-color:rgb(113, 75, 103); padding:3px 8px; text-decoration:none; color:#fff; border-radius:3px; font-size:13px\" target=\"_blank\" href=\"http://localhost:8069/my/ticket/22?access_token=b183adb8-bd5d-4266-9363-e1c652d49c30\">View Ticket</a><br><br>\n    </div>\n\n    Best regards,<br><br>\n    Customer Care Team\n</div>\n        ",
+  "attachments": []
+ },
+ {
+  "ticket_id": 23,
+  "date": "2026-12-13 11:15:43",
+  "author": "OdooBot",
+  "type": "notification",
+  "subtype": "Ticket Created",
+  "body": "<div summary=\"o_mail_notification\"><p>Helpdesk Ticket created</p></div>",
+  "attachments": []
+ }
+]

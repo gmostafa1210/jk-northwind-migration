@@ -1,0 +1,5 @@
+  sale.order.x_studio_customer_po owned by ['northwind_custom', 'studio_customization']
+  res.partner.x_studio_customer_since owned by ['northwind_custom', 'studio_customization']
+  res.partner.x_studio_loyalty_tier owned by ['northwind_custom', 'studio_customization']
+  sale.order.x_studio_rush_order owned by ['northwind_custom', 'studio_customization']
+PROTECT OK

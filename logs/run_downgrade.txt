@@ -1,0 +1,76 @@
+== 1. restore golden backup as nw18_down (golden copy is never touched)
+== 2. list EE modules
+2026-12-13 11:36:36,227 63075 WARNING nw18_down odoo.addons.attachment_indexation.models.ir_attachment: Attachment indexation of PDF documents is unavailable because the 'pdfminer' Python library cannot be found on the system. You may install it from https://pypi.org/project/pdfminer.six/ (e.g. `pip3 install pdfminer.six`) 
+EE modules installed (78):
+account_accountant,account_accountant_batch_payment,account_accountant_check_printing,account_asset,account_auto_transfer,account_avatax,account_avatax_sale,account_avatax_stock,account_bank_statement_extract,account_bank_statement_import,account_bank_statement_import_camt,account_bank_statement_import_csv,account_bank_statement_import_ofx,account_base_import,account_batch_payment,account_disallowed_expenses,account_external_tax,account_extract,account_followup,account_invoice_extract,account_invoice_extract_purchase,account_loans,account_online_synchronization,account_reports,account_reports_cash_basis,accountant,analytic_enterprise,contacts_enterprise,crm_enterprise,crm_helpdesk,currency_rate_live,digest_enterprise,documents,documents_account,documents_product,documents_sign,documents_spreadsheet,helpdesk,helpdesk_sale,helpdesk_sms,iap_extract,l10n_us_1099,l10n_us_check_printing,l10n_us_payment_nacha,l10n_us_reports,mail_enterprise,mail_mobile,product_barcodelookup,sale_account_accountant,sale_external_tax,sign,snailmail_account_followup,spreadsheet_dashboard_account_accountant,spreadsheet_dashboard_crm,spreadsheet_dashboard_documents,spreadsheet_dashboard_edition,spreadsheet_dashboard_helpdesk,spreadsheet_dashboard_purchase_stock,spreadsheet_dashboard_stock,spreadsheet_edition,spreadsheet_sale_management,stock_accountant,stock_barcode,stock_enterprise,web_cohort,web_enterprise,web_gantt,web_grid,web_map,web_mobile,web_studio,website_documents,website_enterprise,website_helpdesk,website_product_barcodelookup,website_sale_dashboard,website_sale_external_tax,website_studio
+== 3. export data that EE uninstall will delete
+2026-12-13 11:36:39,332 63087 WARNING nw18_down odoo.addons.attachment_indexation.models.ir_attachment: Attachment indexation of PDF documents is unavailable because the 'pdfminer' Python library cannot be found on the system. You may install it from https://pypi.org/project/pdfminer.six/ (e.g. `pip3 install pdfminer.six`) 
+EXPORT OK {"helpdesk_tickets": 23, "helpdesk_messages": 38, "sign_requests": 2, "documents": 16, "studio_fields": 4, "studio_views": 2, "report_files": 18, "bank_statement_lines": 14}
+== 4. protect Studio customizations (move them into northwind_custom)
+2026-12-13 11:36:44,212 63098 WARNING nw18_down odoo.addons.attachment_indexation.models.ir_attachment: Attachment indexation of PDF documents is unavailable because the 'pdfminer' Python library cannot be found on the system. You may install it from https://pypi.org/project/pdfminer.six/ (e.g. `pip3 install pdfminer.six`) 
+2026-12-13 11:36:55,288 63118 WARNING nw18_down odoo.addons.attachment_indexation.models.ir_attachment: Attachment indexation of PDF documents is unavailable because the 'pdfminer' Python library cannot be found on the system. You may install it from https://pypi.org/project/pdfminer.six/ (e.g. `pip3 install pdfminer.six`) 
+  sale.order.x_studio_customer_po owned by ['northwind_custom', 'studio_customization']
+  res.partner.x_studio_customer_since owned by ['northwind_custom', 'studio_customization']
+  res.partner.x_studio_loyalty_tier owned by ['northwind_custom', 'studio_customization']
+  sale.order.x_studio_rush_order owned by ['northwind_custom', 'studio_customization']
+PROTECT OK
+== 4b. keep business records that EE modules own by xmlid (uninstall would delete them)
+2026-12-13 11:36:58,383 63130 WARNING nw18_down odoo.addons.attachment_indexation.models.ir_attachment: Attachment indexation of PDF documents is unavailable because the 'pdfminer' Python library cannot be found on the system. You may install it from https://pypi.org/project/pdfminer.six/ (e.g. `pip3 install pdfminer.six`) 
+  rescue account_bank_statement_import.ofx_partner_bank_1 (res.partner.bank 3)
+  rescue account_bank_statement_import.ofx_partner_bank_2 (res.partner.bank 4)
+  rescue account_bank_statement_import.qif_partner_bank_1 (res.partner.bank 5)
+  rescue account_bank_statement_import.qif_partner_bank_2 (res.partner.bank 6)
+  rescue account_loans.account_loans_journal_loan (account.journal 9)
+  rescue helpdesk_sale.sale_order_helpdesk_1 (sale.order 25)
+  rescue helpdesk_sale.sale_order_helpdesk_2 (sale.order 26)
+  rescue helpdesk_sale.sale_order_helpdesk_3 (sale.order 27)
+  rescue helpdesk_sale.sale_order_line_helpdesk_1 (sale.order.line 51)
+  rescue helpdesk_sale.sale_order_line_helpdesk_2 (sale.order.line 52)
+  rescue helpdesk_sale.sale_order_line_helpdesk_3 (sale.order.line 53)
+  rescue product_barcodelookup.product_attribute_lookup_1 (product.attribute 7)
+  rescue product_barcodelookup.product_attribute_lookup_2 (product.attribute 8)
+  rescue product_barcodelookup.product_attribute_lookup_3 (product.attribute 9)
+  rescue product_barcodelookup.product_attribute_lookup_4 (product.attribute 10)
+  rescue product_barcodelookup.product_attribute_lookup_5 (product.attribute 11)
+  rescue product_barcodelookup.product_attribute_lookup_6 (product.attribute 12)
+  rescue product_barcodelookup.product_attribute_lookup_7 (product.attribute 13)
+  rescue product_barcodelookup.product_attribute_lookup_8 (product.attribute 14)
+  rescue spreadsheet_sale_management.sale_order_template_line_assembly (sale.order.template.line 5)
+  rescue spreadsheet_sale_management.sale_order_template_line_delivery (sale.order.template.line 6)
+  rescue stock_barcode.product_cable_management_box_2 (product.product 45)
+  rescue stock_barcode.product_custom_cabinet_metric (product.product 47)
+  rescue stock_barcode.product_custom_cabinet_usa (product.product 46)
+  rescue stock_barcode.product_cable_management_box_2_product_template (product.template 36)
+  rescue stock_barcode.product_custom_cabinet_metric_product_template (product.template 38)
+  rescue stock_barcode.product_custom_cabinet_usa_product_template (product.template 37)
+  rescue stock_barcode.demo_package (stock.quant.package 1)
+RESCUED 28 records
+== 5. uninstall EE modules in order
+2026-12-13 11:37:01,573 63142 WARNING nw18_down odoo.addons.attachment_indexation.models.ir_attachment: Attachment indexation of PDF documents is unavailable because the 'pdfminer' Python library cannot be found on the system. You may install it from https://pypi.org/project/pdfminer.six/ (e.g. `pip3 install pdfminer.six`) 
+uninstalling (apps): documents,helpdesk,sign
+EE still installed after apps: 64
+2026-12-13 11:37:19,708 63171 WARNING nw18_down odoo.addons.attachment_indexation.models.ir_attachment: Attachment indexation of PDF documents is unavailable because the 'pdfminer' Python library cannot be found on the system. You may install it from https://pypi.org/project/pdfminer.six/ (e.g. `pip3 install pdfminer.six`) 
+uninstalling (accounting): account_accountant,account_accountant_batch_payment,account_accountant_check_printing,account_asset,account_auto_transfer,account_avatax,account_avatax_sale,account_avatax_stock,account_bank_statement_extract,account_bank_statement_import,account_bank_statement_import_camt,account_bank_statement_import_csv,account_bank_statement_import_ofx,account_base_import,account_batch_payment,account_disallowed_expenses,account_external_tax,account_extract,account_followup,account_invoice_extract,account_invoice_extract_purchase,account_loans,account_online_synchronization,account_reports,account_reports_cash_basis,accountant,l10n_us_1099,l10n_us_check_printing,l10n_us_payment_nacha,l10n_us_reports
+EE still installed after accounting: 28
+2026-12-13 11:37:39,106 63208 WARNING nw18_down odoo.addons.attachment_indexation.models.ir_attachment: Attachment indexation of PDF documents is unavailable because the 'pdfminer' Python library cannot be found on the system. You may install it from https://pypi.org/project/pdfminer.six/ (e.g. `pip3 install pdfminer.six`) 
+uninstalling (website): website_enterprise,website_product_barcodelookup,website_sale_dashboard,website_studio
+EE still installed after website: 24
+2026-12-13 11:37:49,676 63230 WARNING nw18_down odoo.addons.attachment_indexation.models.ir_attachment: Attachment indexation of PDF documents is unavailable because the 'pdfminer' Python library cannot be found on the system. You may install it from https://pypi.org/project/pdfminer.six/ (e.g. `pip3 install pdfminer.six`) 
+uninstalling (studio): web_studio
+EE still installed after studio: 23
+2026-12-13 11:38:03,726 63257 WARNING nw18_down odoo.addons.attachment_indexation.models.ir_attachment: Attachment indexation of PDF documents is unavailable because the 'pdfminer' Python library cannot be found on the system. You may install it from https://pypi.org/project/pdfminer.six/ (e.g. `pip3 install pdfminer.six`) 
+uninstalling (leftovers): analytic_enterprise,contacts_enterprise,crm_enterprise,currency_rate_live,digest_enterprise,iap_extract,mail_enterprise,mail_mobile,product_barcodelookup,spreadsheet_dashboard_crm,spreadsheet_dashboard_edition,spreadsheet_dashboard_purchase_stock,spreadsheet_dashboard_stock,spreadsheet_edition,spreadsheet_sale_management,stock_barcode,stock_enterprise,web_cohort,web_gantt,web_grid,web_map,web_mobile
+EE still installed after leftovers: 1
+2026-12-13 11:38:15,361 63280 WARNING nw18_down odoo.addons.attachment_indexation.models.ir_attachment: Attachment indexation of PDF documents is unavailable because the 'pdfminer' Python library cannot be found on the system. You may install it from https://pypi.org/project/pdfminer.six/ (e.g. `pip3 install pdfminer.six`) 
+uninstalling (web): web_enterprise
+EE still installed after web: 0
+== 6. start on 18 Community only (no EE path) and check
+no warnings on CE start
+2026-12-13 11:38:27,951 63312 WARNING nw18_down odoo.addons.attachment_indexation.models.ir_attachment: Attachment indexation of PDF documents is unavailable because the 'pdfminer' Python library cannot be found on the system. You may install it from https://pypi.org/project/pdfminer.six/ (e.g. `pip3 install pdfminer.six`) 
+  sale.order.x_studio_customer_po: 22 records with a value
+  sale.order.x_studio_rush_order: 11 records with a value
+  res.partner.x_studio_loyalty_tier: 10 records with a value
+  res.partner.x_studio_customer_since: 10 records with a value
+CHECK OK
+== 7. backup nw18_down as nw18_ce
+DOWNGRADE DONE

@@ -1,0 +1,5 @@
+  sale.order.x_studio_customer_po: 22 records with a value
+  sale.order.x_studio_rush_order: 11 records with a value
+  res.partner.x_studio_loyalty_tier: 10 records with a value
+  res.partner.x_studio_customer_since: 10 records with a value
+CHECK OK

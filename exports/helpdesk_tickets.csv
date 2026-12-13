@@ -1,0 +1,114 @@
+id,ref,name,team,stage,partner,partner_email,user,priority,tags,create_date,close_date,description
+1,01,Kitchen collapsing,Customer Care,In Progress,Azure Interior,vauxoo@yourcompany.example.com,Mitchell Admin,3,,2026-12-13 11:15:39.581580,False,
+2,02,Where can I download a catalog?,Customer Care,New,Ready Mat,info@deltapc.example.com,False,0,,2026-12-13 11:15:39.581580,False,
+3,03,Warranty,Customer Care,New,"My Company (San Francisco), Chester Reed",chester.reed79@example.com,Mitchell Admin,2,,2026-12-13 11:15:39.581580,False,"
+<p>Hello,<br><br>
+I would like to know what kind of warranties you are offering for your products.<br>
+Here is my contact number: 123456789<br><br>
+Thank you,<br>
+Chester Reed</p>
+        "
+4,04,Wood Treatment,Customer Care,Solved,Ready Mat,info@deltapc.example.com,Marc Demo,0,,2026-12-13 11:15:39.581580,2026-12-13 11:15:42,"<p>Hello,<br><br>
+Is the wood from your furniture treated with a particular product? What would you recommend to maintain the quality of a dining table?<br>
+Your assistance would be greatly appreciated.<br><br>
+Thanks in Advance,<br>
+Azure Interior</p>
+        "
+5,05,Chair dimensions,Customer Care,Solved,Azure Interior,vauxoo@yourcompany.example.com,Mitchell Admin,0,,2026-12-12 11:15:42.464790,2026-12-13 11:15:42,"<p>Can you please tell me the dimensions of your “Office chair Black”? Also I am unable to find the information on your official site.<br>
+I look forward to your kind response.<br><br>
+Thank you!</p>
+        "
+6,06,Lost key,Customer Care,In Progress,Gemini Furniture,john.b@tech.info,Mitchell Admin,0,,2026-12-13 11:15:39.581580,False,"<p>Hello,<br><br>
+I bought a locker a few years ago and I, unfortunately, lost the key. I cannot retrieve the documents I had left in there without damaging the furniture item. What solution do you offer?<br><br>
+Thanks in advance for your help.<br>
+Kind regards,<br>
+Gemini Furniture</p>
+        "
+7,07,Furniture delivery,Customer Care,Cancelled,Acme Corporation,info@agrolait.com,Mitchell Admin,0,,2026-12-04 11:15:42.523011,2026-12-13 11:15:42,"<p>Hi,<br><br>
+I was wondering if you were delivering the furniture or if we needed to pick it up at your warehouse?<br>
+If you do take care of the delivery, are there any extra costs?<br><br>
+Regards,<br>
+Acme Corporation</p>
+        "
+8,08,Cabinets in kit,VIP Support,New,The Jackson Group,jackson.group82@example.com,False,0,,2026-12-13 11:15:39.581580,False,"<p>Hello,<br><br>
+I would like to know if your cabinets come in a kit? They seem quite large and I am not sure they will fit through my front door.<br><br>
+Thank you for your help.<br>
+Best regards,<br>
+Jackson Group</p>
+        "
+9,09,Missing user manual,VIP Support,New,Azure Interior,vauxoo@yourcompany.example.com,False,0,,2026-12-13 11:15:39.581580,False,"<p>Hello,<br><br>
+I recently purchased one of your wardrobes in a kit. Unfortunately, I didn’t receive the user manual, so I cannot assemble the item. Could you send me this document?<br><br>
+Thank you.<br>
+Kind regards,</p>
+        "
+10,10,Ugly Chair,VIP Support,Solved,Acme Corporation,info@agrolait.com,Mitchell Admin,0,,2026-12-13 11:15:39.581580,2026-12-13 11:15:42,"<p>Hello,<br><br>
+I purchased a chair from you last week. I now realize it doesn’t go well with the rest of my furniture, so I would like to return it and to get a refund.<br><br>
+Regards,<br>
+Acme Corporation</p>
+        "
+11,11,Couch,VIP Support,In Progress,Wood Corner,bhu.a100@ic.example.com,Marc Demo,0,,2026-12-13 11:15:39.581580,False,"<p>Hello,<br><br>
+The couch I ordered was scratched during the delivery. Would it be possible to have a gesture of goodwill?<br>
+Thank you for considering my request.<br><br>
+Best regards,</p>
+        "
+12,12,Chair wheels aren’t working,VIP Support,New,"My Company (San Francisco), Chester Reed",chester.reed79@example.com,False,3,"Repair,Service",2026-12-12 11:15:42.757292,False,"<p>The chair I bought last year isn't turning correctly anymore. Are you selling spare parts for the wheels?<br><br>
+Thank you in advance for your help.<br>
+Chester Reed</p>
+        "
+13,13,Cabinet Colour and Lock aren't proper,VIP Support,New,The Jackson Group,jackson.group82@example.com,Mitchell Admin,3,"Repair,Service",2026-12-13 11:15:39.581580,False,"<p>Hi,<br><br>
+I purchased a ""Cabinet With Doors"" from your store a few days ago. The lock is not working properly and the color is wrong. This is unacceptable! I am asking for a product that corresponds to my order and that matches the quality you are advertising.<br><br>
+Regards,<br>
+The Jackson Group</p>
+        "
+14,14,Lamp Stand is bent,VIP Support,New,Ready Mat,info@deltapc.example.com,Marc Demo,2,,2026-12-13 11:15:39.581580,False,"<p>Hello,<br><br>
+Yesterday I purchased a lamp stand from your site but the product I received is bent.<br>
+Would it be possible to get a replacement?<br><br>
+Regards,<br>
+Ready Mat</p>
+        "
+15,15,Table legs are unbalanced,VIP Support,In Progress,Azure Interior,vauxoo@yourcompany.example.com,Mitchell Admin,3,"Repair,Service",2026-12-13 11:15:39.581580,False,"<p>Hi,<br><br>
+A few days ago, I bought a Four Persons Desk. While assembling it in my office, I found that the legs of the table were not properly balanced. Could you please come and fix this?<br>
+Kindly do this as early as possible.<br><br>
+Best,<br>
+Azure Interior</p>
+        "
+16,16,Drawer’s slides and handle have a defect,VIP Support,In Progress,Acme Corporation,info@agrolait.com,Mitchell Admin,3,,2026-12-13 11:15:39.581580,False,"<p>Hi,<br><br>
+I have purchased a ""Drawer"" from your store but the slides and the handle seem to have a defect.<br>
+Would it be possible for you to fix it?<br><br>
+Regards,<br>
+Acme</p>
+        "
+17,17,Want to change the place of the dining area,VIP Support,In Progress,Gemini Furniture,john.b@tech.info,Marc Demo,0,,2026-12-13 11:15:39.581580,False,"<p>Hello,<br><br>
+I want to change the location of the dining area and would like your advice.<br>
+Hope to hear from you soon.<br><br>
+Best,<br>
+Gemini Furniture</p>
+        "
+18,18,Received Product is damaged,VIP Support,Solved,Azure Interior,vauxoo@yourcompany.example.com,Marc Demo,0,,2026-12-03 11:15:42.924541,2026-12-13 11:15:42,"<p>Hi,<br><br>
+I ordered a ""Table Kit"" from your store but the delivered product is damaged. I demand a refund as soon as possible.<br><br>
+Regards,</p>
+        "
+19,19,Delivered wood panel is not what I ordered,VIP Support,Solved,Wood Corner,bhu.a100@ic.example.com,Mitchell Admin,2,,2026-12-09 11:15:42.952911,2026-12-13 11:15:42,"<p>Hello,<br><br>
+I ordered a wood panel from your online store, but the delivered product is not what I had ordered.<br><br>
+Could you please replace it with the right product?<br>
+Waiting for your response.<br><br>
+Best,<br>
+Wood Corner</p>
+        "
+20,20,Table not delivered on time,VIP Support,In Progress,Azure Interior,vauxoo@yourcompany.example.com,Mitchell Admin,3,Service,2026-12-13 11:15:39.581580,False,"<p>Hi,<br><br>
+A few days ago, I bought a Four Persons Desk. but it's still not delivered?<br>
+Kindly do this as early as possible.<br><br>
+Best,<br>
+Azure Interior</p>
+        "
+21,21,Where can I shop the same product?,Customer Care,New,Ready Mat,info@deltapc.example.com,False,0,,2026-12-13 11:15:39.581580,False,
+22,22,What's the best kitchen cabinet varnish for your home?,Customer Care,New,"My Company (San Francisco), Chester Reed",chester.reed79@example.com,Mitchell Admin,1,,2026-12-13 11:15:39.581580,False,"<p>Hello,<br><br>
+I would like to know What's the best kitchen cabinet varnish for your home?<br><br>
+Thank you,<br>
+Chester Reed</p>
+        "
+23,23,What customization features are available for cabinet?,Customer Care,In Progress,"My Company (San Francisco), Chester Reed",chester.reed79@example.com,Mitchell Admin,1,,2026-12-13 11:15:39.581580,False,"<p>Hello,<br><br>
+I would like to know What customization features are available for cabinet?<br><br>
+Thank you,<br>
+Chester Reed</p>
+        "

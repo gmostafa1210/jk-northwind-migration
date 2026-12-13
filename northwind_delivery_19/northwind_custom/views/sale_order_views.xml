@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- replaces the Studio view "Odoo Studio: sale.order.form customization" -->
+    <record id="view_order_form_northwind" model="ir.ui.view">
+        <field name="name">sale.order.form.northwind</field>
+        <field name="model">sale.order</field>
+        <field name="inherit_id" ref="sale.view_order_form"/>
+        <field name="priority">99</field>
+        <field name="arch" type="xml">
+            <field name="payment_term_id" position="after">
+                <field name="x_studio_customer_po"/>
+                <field name="x_studio_rush_order"/>
+            </field>
+        </field>
+    </record>
+</odoo>

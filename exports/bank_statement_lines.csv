@@ -1,0 +1,15 @@
+id,date,journal,ref,partner,amount,is_reconciled,matched
+1,2026-01-01,Bank,Initial balance,False,5103.0,False,
+2,2026-01-01,Bank,INV/2026/00002 and INV/2026/00003,Azure Interior,1275.0,False,
+3,2026-12-13,Bank,Bank Fees,False,-32.58,False,
+4,2026-12-13,Bank,Prepayment,Azure Interior,650.0,False,
+5,2026-12-13,Bank,"First $ 2,000.00 of invoice 2026/00001",Azure Interior,2000.0,False,
+6,2026-12-13,Bank,Last Year Interests,False,102.78,False,
+7,2026-12-13,Bank,INV/2026/00002,Acme Corporation,750.0,False,
+8,2026-12-13,Bank,R:9772938  10/07 AX 9415116318 T:5 BRT: 100.00 C/ croip,False,96.67,False,
+15,2024-02-25,Bank,INV/2024/00001,Acme Corporation,2280.0,True,INV/2024/00001
+16,2024-05-25,Bank,INV/2024/00002,Azure Interior,1680.0,True,INV/2024/00002
+17,2024-08-25,Bank,INV/2024/00003,Acme Corporation,1080.0,True,INV/2024/00003
+18,2024-11-25,Bank,INV/2024/00004,Azure Interior,2880.0,True,INV/2024/00004
+19,2025-02-25,Bank,INV/2025/00001,Acme Corporation,2280.0,True,INV/2025/00001
+20,2025-05-25,Bank,INV/2025/00002,Azure Interior,1680.0,True,INV/2025/00002

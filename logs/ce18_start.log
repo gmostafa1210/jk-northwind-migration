@@ -1,0 +1,15 @@
+2026-12-13 11:38:25,029 63298 INFO ? odoo: Odoo version 18.0 
+2026-12-13 11:38:25,029 63298 INFO ? odoo: addons paths: ['/opt/odoo/odoo18/odoo/odoo/addons', '/home/gm/.local/share/Odoo/addons/18.0', '/opt/odoo/odoo18/odoo/addons', '/opt/odoo/odoo19/custom-19/northwind-migration/northwind_delivery_18'] 
+2026-12-13 11:38:25,029 63298 INFO ? odoo: database: gm@localhost:default 
+2026-12-13 11:38:25,159 63298 INFO ? odoo.addons.base.models.ir_actions_report: Will use the Wkhtmltopdf binary at /usr/local/bin/wkhtmltopdf 
+2026-12-13 11:38:25,166 63298 INFO ? odoo.addons.base.models.ir_actions_report: Will use the Wkhtmltoimage binary at /usr/local/bin/wkhtmltoimage 
+2026-12-13 11:38:25,324 63298 INFO nw18_down odoo.modules.loading: loading 1 modules... 
+2026-12-13 11:38:25,331 63298 INFO nw18_down odoo.modules.loading: 1 modules loaded in 0.01s, 0 queries (+0 extra) 
+2026-12-13 11:38:25,377 63298 INFO nw18_down odoo.modules.loading: loading 98 modules... 
+2026-12-13 11:38:25,383 63298 WARNING nw18_down odoo.addons.attachment_indexation.models.ir_attachment: Attachment indexation of PDF documents is unavailable because the 'pdfminer' Python library cannot be found on the system. You may install it from https://pypi.org/project/pdfminer.six/ (e.g. `pip3 install pdfminer.six`) 
+2026-12-13 11:38:26,260 63298 INFO nw18_down odoo.modules.loading: 98 modules loaded in 0.88s, 0 queries (+0 extra) 
+2026-12-13 11:38:26,558 63298 INFO nw18_down odoo.modules.loading: Modules loaded. 
+2026-12-13 11:38:26,563 63298 INFO nw18_down odoo.modules.registry: Registry loaded in 1.263s 
+2026-12-13 11:38:26,564 63298 INFO nw18_down odoo.service.server: Initiating shutdown 
+2026-12-13 11:38:26,564 63298 INFO nw18_down odoo.service.server: Hit CTRL-C again or send a second signal to force the shutdown. 
+2026-12-13 11:38:26,564 63298 INFO nw18_down odoo.sql_db: ConnectionPool(read/write;used=0/count=0/max=64): Closed 1 connections  

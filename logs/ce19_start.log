@@ -1,0 +1,13 @@
+2026-12-13 15:42:40,074 21481 INFO ? odoo: Odoo version 19.0 
+2026-12-13 15:42:40,076 21481 INFO ? odoo: addons paths: _NamespacePath(['/opt/odoo/odoo19/odoo/odoo/addons', '/home/gm/.local/share/Odoo/addons/19.0', '/opt/odoo/odoo19/odoo/addons', '/opt/odoo/odoo19/custom-19/northwind-migration/northwind_delivery_19']) 
+2026-12-13 15:42:40,076 21481 INFO ? odoo: database: gm@localhost:default 
+2026-12-13 15:42:40,504 21481 INFO nw19_ce odoo.modules.loading: loading 1 modules... 
+2026-12-13 15:42:40,509 21481 INFO nw19_ce odoo.modules.loading: 1 modules loaded in 0.00s, 0 queries (+0 extra) 
+2026-12-13 15:42:40,546 21481 INFO nw19_ce odoo.modules.loading: loading 108 modules... 
+2026-12-13 15:42:40,556 21481 WARNING nw19_ce odoo.addons.attachment_indexation.models.ir_attachment: Attachment indexation of PDF documents is unavailable because the 'pdfminer.six' Python library cannot be found on the system. You may install it from https://pypi.org/project/pdfminer.six/ (e.g. `pip3 install pdfminer.six`) 
+2026-12-13 15:42:41,365 21481 INFO nw19_ce odoo.modules.loading: 108 modules loaded in 0.82s, 0 queries (+0 extra) 
+2026-12-13 15:42:41,643 21481 INFO nw19_ce odoo.modules.loading: Modules loaded. 
+2026-12-13 15:42:41,704 21481 INFO nw19_ce odoo.registry: Registry loaded in 1.228s 
+2026-12-13 15:42:41,704 21481 INFO nw19_ce odoo.service.server: Initiating shutdown 
+2026-12-13 15:42:41,704 21481 INFO nw19_ce odoo.service.server: Hit CTRL-C again or send a second signal to force the shutdown. 
+2026-12-13 15:42:41,704 21481 INFO nw19_ce odoo.sql_db: ConnectionPool(read/write;used=0/count=0/max=64): Closed 1 connections  

@@ -1,0 +1,17 @@
+id,name,folder,type,url,owner,partner,res_model,res_id,tags,file
+5,Video: Odoo Documents,Internal,url,https://youtu.be/Ayab6wZ_U1A,OdooBot,False,,,"Validated,Presentations",
+9,Mails_inbox.pdf,Internal,binary,,OdooBot,False,documents.document,9,,documents/Internal/915_Mails_inbox.pdf
+10,city.jpg,Internal,binary,,OdooBot,False,documents.document,10,,documents/Internal/916_city.jpg
+11,mail.png,Internal,binary,,OdooBot,False,documents.document,11,,documents/Internal/917_mail.png
+12,people.jpg,Internal,binary,,OdooBot,False,documents.document,12,,documents/Internal/919_people.jpg
+13,Invoice-INV_2018_0007.pdf,Finance,binary,,OdooBot,False,documents.document,13,Validated,documents/Finance/920_Invoice-INV_2018_0007.pdf
+14,invoice Azure Interior.pdf,Finance,binary,,OdooBot,False,documents.document,14,To Validate,documents/Finance/921_invoice Azure Interior.pdf
+15,invoice OpenValue.pdf,Finance,binary,,OdooBot,False,documents.document,15,,documents/Finance/922_invoice OpenValue.pdf
+16,Commercial-Tenancy-Agreement.pdf,Finance,binary,,OdooBot,False,documents.document,16,,documents/Finance/923_Commercial-Tenancy-Agreement.pdf
+17,LA landscape.jpg,Marketing/Brand 1,binary,,OdooBot,False,documents.document,17,Images,documents/Marketing/Brand 1/924_LA landscape.jpg
+18,Sorry Netsuite.jpg,Marketing/Brand 1/Shared,binary,,OdooBot,False,documents.document,18,Ads,documents/Marketing/Brand 1/Shared/925_Sorry Netsuite.jpg
+21,Odoo CLA.pdf,Internal,binary,,OdooBot,False,sign.template,4,"Validated,HR,Contracts",documents/Internal/908_Odoo_Individual_Contributor_License_Agreement.pdf
+22,Employment Contract.pdf,Internal,binary,,OdooBot,False,sign.template,2,"Validated,HR,Contracts",documents/Internal/906_Employment Contract.pdf
+23,sample-nda.pdf,Internal,binary,,OdooBot,False,sign.template,3,Contracts,documents/Internal/907_Non-Disclosure Agreement.pdf
+25,Pipeline dashboard,Spreadsheet,binary,,OdooBot,False,documents.document,25,,documents/Spreadsheet/1102_Pipeline dashboard
+26,Sales Commissions,Spreadsheet,binary,,OdooBot,False,documents.document,26,,documents/Spreadsheet/1104_Sales Commissions
